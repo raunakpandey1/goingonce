@@ -69,6 +69,7 @@ In production, the same tools would call ACV and Copart's inventory, inspection 
 
 ## How it's built
 
+
 ```
 app.py                      Streamlit UI (4 tabs)
 api.py                      HTTP API for the React UI (streams agent steps as Server-Sent Events)
