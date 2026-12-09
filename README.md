@@ -90,7 +90,7 @@ docs/screenshots/           App screenshots for slides
 tests/                      24 tests, including a click-through of every tab and the API
 ```
 
-- Claude is used for language and photos only; search, history checks, prices, negotiation math and logistics are plain code, so results repeat.
+- Claude handles language and photos; search, history checks, pricing, negotiation and logistics run in plain code.
 - Model: `claude-opus-5-5` (change with `CARCOMPASS_MODEL` in `.env`). If a Claude call fails, that step uses its saved result.
 
 ```bash
